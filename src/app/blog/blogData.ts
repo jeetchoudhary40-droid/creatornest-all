@@ -39,6 +39,369 @@ export const BLOG_CATEGORIES = [
 
 export const STATIC_POSTS: BlogPost[] = [
   {
+    id: 'how-to-use-google-gemini-skill-download-guide',
+    title: 'How to Use Google Gemini Skill (2026): Step-by-Step Guide & Direct Skill Download Links',
+    title_hi: 'Google Gemini Skill का उपयोग कैसे करें (2026): स्टेप-बाय-स्टेप गाइड और ऑफिशियल Skill डाउनलोड लिंक्स',
+    meta_title: 'How to Use Google Gemini Skill: Step-by-Step Guide & Download Links',
+    meta_title_hi: 'Google Gemini Skill कैसे इस्तेमाल करें: पूरी गाइड और डाउनलोड लिंक (2026)',
+    meta_description: 'Learn how to use Google Gemini Skill step by step. Get official Gemini Skill download links (ZIP & SKILL.md), install via Gemini Web App or CLI, and automate creator workflows.',
+    meta_description_hi: 'जानिए Google Gemini Skill को स्टेप-बाय-स्टेप कैसे उपयोग करें। ऑफिशियल Gemini Skill डाउनलोड लिंक (ZIP व SKILL.md), CLI इंस्टॉलेशन और कस्टम टेम्पलेट्स यहाँ पाएं।',
+    slug: 'how-to-use-google-gemini-skill-download-guide',
+    category: 'production',
+    readTime: '10 min read',
+    readTime_hi: '10 मिनट पढ़ें',
+    tags: [
+      'How to Use Google Gemini Skill',
+      'Google Gemini Skill Download',
+      'Gemini Skill Download Link',
+      'Gemini SKILL.md',
+      'Google Gemini Skills Guide',
+      'Gemini CLI Skills',
+      'Gemini Custom Skills',
+      'AI Workflow Automation'
+    ],
+    tags_hi: [
+      'Google Gemini Skill गाइड',
+      'Gemini Skill डाउनलोड लिंक',
+      'Gemini SKILL.md हिंदी',
+      'Google Gemini AI टूल्स',
+      'Gemini CLI स्किल्स',
+      'AI वर्कफ़्लो ऑटोमेशन'
+    ],
+    featured: true,
+    excerpt: 'Want to turn Google Gemini into a specialized workflow engine without re-typing long prompts? Follow this step-by-step guide on how to download, install, and use Google Gemini Skills (SKILL.md & ZIP packs) across the Gemini Web App, Google AI Studio, and Gemini CLI.',
+    excerpt_hi: 'बार-बार लंबे प्रॉम्प्ट लिखने से परेशान हैं? इस स्टेप-बाय-स्टेप गाइड में जानें कि Google Gemini Skills (SKILL.md और ZIP पैक) को कैसे डाउनलोड, इंस्टॉल और उपयोग करें — और पाएं सभी ज़रूरी Gemini Skill डाउनलोड लिंक्स।',
+    featured_image: '/images/blog/how-to-use-google-gemini-skill-2026.jpg',
+    created_at: new Date('2026-12-02T11:30:00Z').toISOString(),
+    status: 'published',
+    author: {
+      full_name: 'Aarav Mehta',
+      avatar_url: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150',
+      role: 'Head of Emerging AI Technologies',
+      role_hi: 'हेड ऑफ इमर्जिंग AI टेक्नोलॉजीज'
+    },
+    content: `
+      <p class="text-xs sm:text-sm text-gray-400 border-b border-white/10 pb-3 mb-6">
+        <em>Last Updated: December 2026 | Verified with Official Google Gemini Skills &amp; Agent Skills Open Standard (SKILL.md)</em>
+      </p>
+
+      <p>If you still copy and paste giant system prompts every time you open Gemini, you are working way harder than you need to. <strong>Google Gemini Skills</strong> have completely transformed how creators, marketers, and developers automate repeatable tasks inside Gemini—turning one-off chats into consistent, plug-and-play AI workflows.</p>
+
+      <p>Whether you searched for <strong>how to use Google Gemini Skill</strong> inside the Gemini web app, or you are looking for a verified <strong>Gemini Skill download link</strong> to import ready-made <code>SKILL.md</code> packs, this step-by-step guide covers everything from direct downloads to building your own custom creator skills.</p>
+
+      <h2 id="gemini-skill-download-links">1. Important Google Gemini Skill Download Links (Official Hub)</h2>
+      <p>Before diving into the setup tutorial, bookmark this section. Below are the verified <strong>Google Gemini Skill download links</strong>—including the full official ZIP archive, individual developer skill packages, and direct raw <code>SKILL.md</code> files ready for immediate import.</p>
+
+      <div class="my-6 p-5 rounded-2xl border border-primary/30 bg-gradient-to-r from-primary/10 via-white/[0.03] to-transparent">
+        <p class="text-sm font-bold text-primary mb-2">⚡ Quick Download: Official Google Gemini Skills Pack (ZIP)</p>
+        <p class="text-xs sm:text-sm text-gray-300 mb-3">Download the complete official Google Gemini Skills repository as a single <code>.zip</code> bundle containing <code>gemini-api-dev</code>, <code>gemini-live-api-dev</code>, <code>gemini-omni-flash-api</code>, and <code>gemini-api-cli</code>.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-xl bg-[#00F2FE] font-bold text-xs sm:text-sm" style="color:#000000;text-decoration:none;">
+            Download Gemini Skills Pack (.ZIP)
+          </a>
+          <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-xl bg-white/10 border border-white/15 font-semibold text-xs sm:text-sm" style="color:#ffffff;text-decoration:none;">
+            Browse Official GitHub Repo
+          </a>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Gemini Skill Name</th>
+            <th>What It Does</th>
+            <th>Direct Download / Skill Link</th>
+            <th>CLI Install Command</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Full Gemini Skills Bundle</strong></td>
+            <td>Complete official pack of all core Google Gemini skills in one archive</td>
+            <td><a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">Download Full .ZIP</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-api-dev</strong></td>
+            <td>Build apps with Gemini &amp; Gemma models, multimodal inputs, and structured outputs</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md" target="_blank" rel="noopener noreferrer">Download SKILL.md</a> | <a href="https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev" target="_blank" rel="noopener noreferrer">Folder</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-api-dev</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-live-api-dev</strong></td>
+            <td>Real-time bidirectional voice, audio &amp; video streaming via WebSockets</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md" target="_blank" rel="noopener noreferrer">Download SKILL.md</a> | <a href="https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-live-api-dev" target="_blank" rel="noopener noreferrer">Folder</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-omni-flash-api</strong></td>
+            <td>Text-to-video, video editing, frame transitions &amp; ffmpeg workflows</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md" target="_blank" rel="noopener noreferrer">Download SKILL.md</a> | <a href="https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-omni-flash-api" target="_blank" rel="noopener noreferrer">Folder</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-omni-flash-api</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-api-cli</strong></td>
+            <td>Run Gemini prompts, media analysis &amp; batch tasks straight from terminal</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-cli/SKILL.md" target="_blank" rel="noopener noreferrer">Download SKILL.md</a> | <a href="https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-cli" target="_blank" rel="noopener noreferrer">Folder</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-api-cli</code></td>
+          </tr>
+          <tr>
+            <td><strong>Gemini Web &amp; Docs Hub</strong></td>
+            <td>Official Gemini web interface &amp; Google AI Studio coding-agent docs</td>
+            <td><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Open Gemini App</a> | <a href="https://ai.google.dev/gemini-api/docs/coding-agents" target="_blank" rel="noopener noreferrer">Official Docs</a></td>
+            <td>Pre-installed inside Google AI Studio Build</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <blockquote>
+        <p><strong>Bookmark Note:</strong> We actively maintain this <strong>Gemini Skill download link directory</strong> as new creator, SEO, and automation skill packs roll out. Check back anytime for updated direct downloads and tested <code>SKILL.md</code> bundles.</p>
+      </blockquote>
+
+      <h2>2. What Is a Google Gemini Skill? (Skills vs. Gems vs. Prompts)</h2>
+      <p>A <strong>Google Gemini Skill</strong> is a portable, modular instruction package—built around an open-standard <code>SKILL.md</code> markdown file—that teaches Gemini <em>how</em> to execute a specialized workflow reliably every single time.</p>
+
+      <p>Unlike legacy <strong>Gemini Gems</strong> (which trapped you inside isolated chat bots) or plain copy-paste prompts (which clutter your context window), Gemini Skills load dynamically inside <em>any</em> normal chat or coding agent only when needed. You can even stack multiple skills together in a single conversation.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Google Gemini Skills (2026)</th>
+            <th>Legacy Gemini Gems</th>
+            <th>Standard Copy-Paste Prompts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Format</strong></td>
+            <td>Portable <code>SKILL.md</code> + optional <code>scripts/</code> &amp; <code>references/</code></td>
+            <td>Closed web-only persona settings</td>
+            <td>Plain text snippet</td>
+          </tr>
+          <tr>
+            <td><strong>How You Trigger It</strong></td>
+            <td>Auto-detected in any chat or invoked via <code>/</code> / <code>@</code></td>
+            <td>Requires opening a separate Gem thread</td>
+            <td>Manual paste every new chat</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-Skill Stacking</strong></td>
+            <td><span style="color:#10B981;font-weight:bold;">YES</span> — combine multiple skills in one prompt</td>
+            <td><span style="color:#EF4444;font-weight:bold;">NO</span> — one Gem per chat</td>
+            <td>Hard to maintain without prompt bloat</td>
+          </tr>
+          <tr>
+            <td><strong>Download &amp; Share</strong></td>
+            <td>Shareable as <code>.zip</code> or <code>SKILL.md</code> file</td>
+            <td>Link-only inside consumer Gemini</td>
+            <td>Text copy only</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. How to Use Google Gemini Skill in the Gemini Web &amp; Mobile App (Step-by-Step)</h2>
+      <p>If you are a content creator, marketer, student, or strategist using <strong>gemini.google.com</strong>, follow these five steps to upload a downloaded skill or build one from scratch:</p>
+
+      <h3>Step 1: Download or Prepare Your Gemini Skill File</h3>
+      <p>Grab a verified <code>SKILL.md</code> file or <code>.zip</code> folder from the <a href="#gemini-skill-download-links">Gemini Skill Download Links table above</a> (or copy our free Creator YouTube SEO <code>SKILL.md</code> template in Section 5 below).</p>
+      <ul>
+        <li>If you downloaded the full GitHub <code>.zip</code> archive, extract it first so you can pick the specific skill folder (for example, <code>skills/gemini-api-dev</code>).</li>
+        <li>Make sure the folder or upload contains a valid <code>SKILL.md</code> file at its root.</li>
+      </ul>
+
+      <h3>Step 2: Open the Gemini Skills Hub</h3>
+      <ol>
+        <li>Open <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">gemini.google.com</a> (or launch the latest Gemini mobile app) and sign in to your Google account.</li>
+        <li>Open the left navigation sidebar and click <strong>Customize</strong> &rarr; <strong>Skills</strong>.</li>
+        <li>Confirm that <strong>Gemini Apps Activity</strong> is enabled if prompted, so your saved skills sync across devices.</li>
+      </ol>
+
+      <h3>Step 3: Upload Your Downloaded Skill or Create a New One</h3>
+      <p>Inside the <strong>Skills</strong> dashboard, you have two fast options:</p>
+      <ul>
+        <li><strong>Option A — Upload a Downloaded Gemini Skill:</strong> Click <strong>Create skill</strong> (or <strong>Import / Upload</strong>) and upload your <code>SKILL.md</code> file, skill folder, or <code>.zip</code> skill package. Gemini automatically reads the YAML header (<code>name</code> and <code>description</code>) and indexes the instructions.</li>
+        <li><strong>Option B — Create with Gemini:</strong> Choose <strong>Create skill with Gemini</strong>, describe your recurring workflow (e.g., <em>"Turn my rough video notes into a high-retention YouTube script with 3 hook options"</em>), and let Gemini draft the structured skill for you.</li>
+      </ul>
+
+      <h3>Step 4: Trigger Your Gemini Skill Inside Any Chat</h3>
+      <p>You never have to leave your main conversation window to use a skill:</p>
+      <ol>
+        <li>Start a fresh chat on Gemini.</li>
+        <li>Type <code>/</code> or <code>@</code> followed by your skill’s name (for example, <code>/youtube-seo-script</code>) to explicitly invoke it—or simply write a prompt that matches the skill’s description so Gemini loads it automatically.</li>
+      </ol>
+
+      <h3>Step 5: Stack Multiple Skills in One Workflow</h3>
+      <p>Need to script a video, audit its compliance, and draft brand outreach emails in one go? Simply reference multiple saved skills in the same prompt. Gemini activates each skill’s rules cleanly without mixing up formats.</p>
+
+      <h2>4. How to Download &amp; Install Google Gemini Skills for Coding Agents &amp; CLI</h2>
+      <p>If you build apps or AI automations using <strong>Google Antigravity</strong>, <strong>Gemini CLI</strong>, <strong>Cursor</strong>, or <strong>Claude Code</strong>, installing the official <code>google-gemini/gemini-skills</code> pack prevents your AI coding assistant from writing outdated code or deprecated SDK imports.</p>
+
+      <h3>Method A: One-Command Install via <code>npx skills</code> (Recommended)</h3>
+      <p>Open your terminal inside your project folder (requires Node.js) and run:</p>
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-[#00F2FE] my-4"><code>npx skills add google-gemini/gemini-skills --skill gemini-api-dev</code></pre>
+      <p>To install all four official Gemini API skills globally across your machine so every project can use them, run:</p>
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-[#00F2FE] my-4"><code>npx skills add google-gemini/gemini-skills --global</code></pre>
+
+      <h3>Method B: Install via Gemini CLI</h3>
+      <p>If you use the official Gemini CLI, install skills straight from a GitHub URL or local folder path:</p>
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-[#00F2FE] my-4"><code>gemini skills install https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev</code></pre>
+
+      <h3>Method C: Manual ZIP Download into <code>.gemini/skills/</code></h3>
+      <ol>
+        <li>Download the <a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">Official Gemini Skills ZIP archive</a>.</li>
+        <li>Extract the folder and copy any skill directory (such as <code>gemini-api-dev</code> or <code>gemini-omni-flash-api</code>) into your workspace’s <code>.gemini/skills/</code> directory (or global user directory <code>~/.gemini/skills/</code>).</li>
+        <li>Restart or open a new prompt in your coding agent and ask it to build with the Gemini API—the agent will automatically load the matching <code>SKILL.md</code> rules.</li>
+      </ol>
+
+      <h2>5. Free Starter Template: Build Your Own Creator <code>SKILL.md</code> File</h2>
+      <p>Want to test a custom skill right now? Save the code block below as a file named <code>SKILL.md</code>, put it inside a folder called <code>youtube-growth-skill</code> (or compress it as a <code>.zip</code>), and upload it straight into Gemini:</p>
+
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-gray-200 my-4"><code>---
+name: youtube-growth-skill
+description: Use when writing high-CTR YouTube titles, 30-second video hooks, SEO descriptions, or Shorts repurposing scripts for creators.
+---
+
+# YouTube Growth &amp; Retention Skill
+
+When the user provides a video topic, rough notes, or transcript:
+
+1. **Title Options (5x)**: Generate 5 clickable, curiosity-driven titles under 55 characters avoiding generic clickbait.
+2. **Thumbnail Text (3x)**: Suggest 3 short 2-to-4 word visual text overlays that complement—never repeat—the title.
+3. **First 30-Second Hook**: Write a punchy opening hook with a clear curiosity gap and zero filler intro ("Hey guys welcome back").
+4. **SEO Description &amp; Tags**: Output a keyword-rich 150-word description plus 12 comma-separated search tags.</code></pre>
+
+      <p>Pair this custom skill with CreatorNest’s free <a href="/tools/youtube-channel-optimizer">YouTube Channel Optimizer</a> and <a href="/tools/youtube-engagement-calculator">YouTube Engagement Rate Calculator</a> to validate your titles, CTR hooks, and sponsorship pricing.</p>
+
+      <h2>6. Pro Tips to Get Better Results from Google Gemini Skills</h2>
+      <ul>
+        <li><strong>Write Trigger-First YAML Descriptions:</strong> The <code>description</code> field at the top of <code>SKILL.md</code> tells Gemini <em>when</em> to activate the skill. Include exact user phrases and keywords (e.g., <em>"Use when drafting brand deal contracts, media kits, or rate cards"</em>).</li>
+        <li><strong>Keep Each Skill Focused on One Job:</strong> Instead of one massive 2,000-line mega-skill, split workflows into modular skills (e.g., <code>hook-writer</code>, <code>brand-pitch</code>, <code>video-seo</code>) and stack them when needed.</li>
+        <li><strong>Include Concrete Examples:</strong> Adding one "Good Output vs. Bad Output" example inside your <code>SKILL.md</code> boosts formatting consistency dramatically.</li>
+        <li><strong>Update Skill Download Links Regularly:</strong> AI SDKs and model names evolve rapidly—refresh your <code>google-gemini/gemini-skills</code> pack with <code>npx skills update</code> or re-download the latest ZIP so your skills never fall behind.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <h3>Where can I find the official Google Gemini Skill download link?</h3>
+      <p>You can download the official open-source Google Gemini Skills bundle directly from Google’s GitHub repository as a <a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">full ZIP archive</a>, or install individual skills like <code>gemini-api-dev</code> using <code>npx skills add google-gemini/gemini-skills</code>.</p>
+
+      <h3>Are Google Gemini Skills free to use?</h3>
+      <p>Yes. Creating custom skills in <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a> and downloading open-standard <code>SKILL.md</code> packages from Google’s official GitHub repository are free. Enterprise-managed team skill libraries are available on Google Workspace and Gemini Enterprise plans.</p>
+
+      <h3>What file format does a Google Gemini Skill use?</h3>
+      <p>Gemini Skills follow the open <strong>Agent Skills</strong> standard. Every skill centers around a markdown file named <code>SKILL.md</code> (with YAML frontmatter for <code>name</code> and <code>description</code>), optionally bundled with <code>scripts/</code> or <code>references/</code> folders inside a <code>.zip</code> archive.</p>
+
+      <h3>Why is my uploaded Gemini Skill not triggering automatically?</h3>
+      <p>Check two things: first, ensure your <code>SKILL.md</code> has a clear, specific <code>description</code> telling Gemini when to trigger it; second, type <code>/</code> or <code>@</code> followed by the exact skill name inside your Gemini chat prompt to invoke it manually.</p>
+    `,
+    content_hi: `
+      <p class="text-xs sm:text-sm text-gray-400 border-b border-white/10 pb-3 mb-6">
+        <em>अंतिम अपडेट: दिसंबर 2026 | ऑफिशियल Google Gemini Skills और SKILL.md ओपन स्टैंडर्ड के आधार पर सत्यापित</em>
+      </p>
+
+      <p>अगर आप आज भी हर नई चैट में Google Gemini को लंबे-लंबे प्रॉम्प्ट कॉपी-पेस्ट करके समझाते हैं, तो आप अपना कीमती समय बर्बाद कर रहे हैं। <strong>Google Gemini Skills</strong> ने क्रिएटर्स, मार्केटर्स और डेवलपर्स के काम करने का तरीका पूरी तरह बदल दिया है। अब आप किसी भी वर्कफ़्लो को एक बार <code>SKILL.md</code> के रूप में सेव या डाउनलोड करके हर चैट में ऑटोमैटिक इस्तेमाल कर सकते हैं।</p>
+
+      <p>इस विस्तृत गाइड में हम स्टेप-बाय-स्टेप सीखेंगे कि <strong>Google Gemini Skill का उपयोग कैसे करें</strong>, ऑफिशियल <strong>Gemini Skill डाउनलोड लिंक</strong> कहाँ से पाएं, और अपना खुद का क्रिएटर स्किल कैसे बनाएं।</p>
+
+      <h2 id="gemini-skill-download-links">1. महत्वपूर्ण Google Gemini Skill डाउनलोड लिंक्स (Official Hub)</h2>
+      <p>नीचे दिए गए टेबल में सभी ऑफिशियल <strong>Google Gemini Skill डाउनलोड लिंक्स</strong> (ZIP पैक, डायरेक्ट <code>SKILL.md</code> फाइल्स और CLI कमांड्स) दिए गए हैं:</p>
+
+      <div class="my-6 p-5 rounded-2xl border border-primary/30 bg-gradient-to-r from-primary/10 via-white/[0.03] to-transparent">
+        <p class="text-sm font-bold text-primary mb-2">⚡ डायरेक्ट डाउनलोड: ऑफिशियल Google Gemini Skills पैक (.ZIP)</p>
+        <p class="text-xs sm:text-sm text-gray-300 mb-3">एक क्लिक में पूरा ऑफिशियल Gemini Skills पैक डाउनलोड करें जिसमें <code>gemini-api-dev</code>, <code>gemini-live-api-dev</code>, <code>gemini-omni-flash-api</code> और <code>gemini-api-cli</code> शामिल हैं।</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-xl bg-[#00F2FE] font-bold text-xs sm:text-sm" style="color:#000000;text-decoration:none;">
+            Gemini Skills पैक डाउनलोड करें (.ZIP)
+          </a>
+          <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-xl bg-white/10 border border-white/15 font-semibold text-xs sm:text-sm" style="color:#ffffff;text-decoration:none;">
+            ऑफिशियल GitHub रेपो देखें
+          </a>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Gemini Skill का नाम</th>
+            <th>उपयोग</th>
+            <th>डायरेक्ट डाउनलोड लिंक</th>
+            <th>CLI इंस्टॉल कमांड</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Full Gemini Skills Bundle</strong></td>
+            <td>सभी ऑफिशियल Gemini स्किल्स का पूरा ZIP पैक</td>
+            <td><a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">Full .ZIP डाउनलोड करें</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-api-dev</strong></td>
+            <td>Gemini और Gemma मॉडल्स, मल्टीमॉडल ऐप्स और API कोडिंग के लिए</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-dev/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md डाउनलोड</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-api-dev</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-live-api-dev</strong></td>
+            <td>रियल-टाइम वॉइस, ऑडियो और वीडियो स्ट्रीमिंग ऐप्स के लिए</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-live-api-dev/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md डाउनलोड</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-omni-flash-api</strong></td>
+            <td>AI वीडियो जनरेशन, एडिटिंग और ffmpeg वर्कफ़्लो के लिए</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-omni-flash-api/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md डाउनलोड</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-omni-flash-api</code></td>
+          </tr>
+          <tr>
+            <td><strong>gemini-api-cli</strong></td>
+            <td>टर्मिनल/कमांड लाइन से सीधे Gemini चलाने के लिए</td>
+            <td><a href="https://raw.githubusercontent.com/google-gemini/gemini-skills/main/skills/gemini-api-cli/SKILL.md" target="_blank" rel="noopener noreferrer">SKILL.md डाउनलोड</a></td>
+            <td><code class="text-xs text-[#00F2FE]">npx skills add google-gemini/gemini-skills --skill gemini-api-cli</code></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Google Gemini Skill क्या है? (Gems से कितना अलग है?)</h2>
+      <p><strong>Google Gemini Skill</strong> एक मॉड्यूलर निर्देश पैकेज (<code>SKILL.md</code> फाइल) है जो Gemini को सिखाता है कि किसी खास काम को हर बार सटीक और एक जैसे फॉर्मेट में कैसे करना है। पुराने <strong>Gems</strong> की तरह आपको अलग चैट विंडो खोलने की ज़रूरत नहीं पड़ती—आप किसी भी सामान्य चैट में <code>/</code> या <code>@</code> लिखकर एक साथ कई Skills इस्तेमाल कर सकते हैं।</p>
+
+      <h2>3. Gemini Web और मोबाइल ऐप में Google Gemini Skill कैसे इस्तेमाल करें (स्टेप-बाय-स्टेप)</h2>
+      <ol>
+        <li><strong>स्टेप 1 — Skill फाइल डाउनलोड करें:</strong> ऊपर दिए गए लिंक से अपनी ज़रूरत की <code>SKILL.md</code> या <code>.zip</code> फाइल डाउनलोड करें (या नीचे दिया गया मुफ्त YouTube SEO टेम्पलेट कॉपी करें)।</li>
+        <li><strong>स्टेप 2 — Customize &rarr; Skills खोलें:</strong> <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">gemini.google.com</a> खोलें, साइड मेनू में <strong>Customize</strong> पर क्लिक करें और <strong>Skills</strong> टैब चुनें।</li>
+        <li><strong>स्टेप 3 — Skill अपलोड या क्रिएट करें:</strong> <strong>Create skill</strong> पर क्लिक करें और अपनी डाउनलोड की गई <code>SKILL.md</code> या <code>.zip</code> फाइल अपलोड करें (या Gemini से खुद नई स्किल लिखवाएं)।</li>
+        <li><strong>स्टेप 4 — चैट में कॉल करें:</strong> किसी भी चैट में <code>/</code> या <code>@</code> के साथ स्किल का नाम लिखें, या संबंधित प्रॉम्प्ट लिखें—Gemini अपने आप सही Skill एक्टिवेट कर लेगा।</li>
+        <li><strong>स्टेप 5 — मल्टी-स्किल स्टैकिंग:</strong> एक ही प्रॉम्प्ट में स्क्रिप्टिंग, थंबनेल आइडिया और ब्रांड पिच के लिए एक से ज्यादा स्किल्स को जोड़कर काम लें।</li>
+      </ol>
+
+      <h2>4. कोडिंग एजेंट्स और CLI में Gemini Skill कैसे इंस्टॉल करें?</h2>
+      <p>अगर आप Google Antigravity, Gemini CLI, Cursor या VS Code इस्तेमाल करते हैं, तो टर्मिनल में यह कमांड चलाकर ऑफिशियल Gemini Skills तुरंत इंस्टॉल कर सकते हैं:</p>
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-[#00F2FE] my-4"><code>npx skills add google-gemini/gemini-skills --global</code></pre>
+      <p>या मैन्युअल रूप से ZIP डाउनलोड करके अनज़िप करें और स्किल फोल्डर को अपने प्रोजेक्ट की <code>.gemini/skills/</code> डायरेक्टरी में रख दें।</p>
+
+      <h2>5. फ्री क्रिएटर टेम्पलेट: अपना खुद का <code>SKILL.md</code> बनाएं</h2>
+      <p>इस टेम्पलेट को <code>SKILL.md</code> नाम से सेव करें और Gemini में अपलोड करके अपने YouTube टाइटल, हुक और SEO डिस्क्रिप्शन ऑटोमेट करें:</p>
+      <pre class="p-4 rounded-xl bg-[#0B111A] border border-white/10 overflow-x-auto text-xs sm:text-sm text-gray-200 my-4"><code>---
+name: youtube-growth-skill
+description: Use when writing high-CTR YouTube titles, 30-second video hooks, and SEO descriptions.
+---
+
+# YouTube Growth &amp; Retention Skill
+1. 55 अक्षरों से छोटे 5 हाई-CTR टाइटल विकल्प दें।
+2. थंबनेल के लिए 3 छोटे (2-4 शब्दों के) विज़ुअल टेक्स्ट सुझाएं।
+3. बिना बोरिंग इंट्रो के 30 सेकंड का दमदार हुक लिखें।
+4. 150 शब्दों का SEO डिस्क्रिप्शन और 12 टैग्स दें।</code></pre>
+
+      <h2>अक्सर पूछे जाने वाले सवाल (FAQs)</h2>
+      <h3>ऑफिशियल Google Gemini Skill डाउनलोड लिंक कहाँ मिलेगा?</h3>
+      <p>आप Google के आधिकारिक GitHub रिपॉजिटरी से पूरा <a href="https://github.com/google-gemini/gemini-skills/archive/refs/heads/main.zip" target="_blank" rel="noopener noreferrer">Gemini Skills ZIP पैक</a> मुफ्त में डाउनलोड कर सकते हैं या <code>npx skills add google-gemini/gemini-skills</code> कमांड से इंस्टॉल कर सकते हैं।</p>
+
+      <h3>क्या Google Gemini Skills मुफ्त हैं?</h3>
+      <p>हाँ, <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">gemini.google.com</a> में कस्टम स्किल्स बनाना और ऑफिशियल GitHub से <code>SKILL.md</code> फाइल्स डाउनलोड करना बिल्कुल मुफ्त है।</p>
+    `
+  },
+  {
     id: 'rbi-new-edf-rules-oct-2026-relief-freelancers-creators',
     title: 'RBI’s New EDF Rules (Oct 2026): Massive Relief for Indian Freelancers & Content Creators',
     title_hi: 'RBI के नए EDF नियम (अक्टूबर 2026): भारतीय फ्रीलांसर्स और कंटेंट क्रिएटर्स को मिली बड़ी राहत',
