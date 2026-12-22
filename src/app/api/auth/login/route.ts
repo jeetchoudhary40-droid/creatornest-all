@@ -56,7 +56,12 @@ export async function POST(req: NextRequest) {
     // Fallback for Super Admin when data/users.json is missing on deployed server
     const envAdminPassword = process.env.ADMIN_PASSWORD;
     const adminEmail = (process.env.ADMIN_EMAIL || 'admin@creatornest.in').trim().toLowerCase();
-    const isAdminIdentifier = loginKey === adminEmail || loginKey === 'admin@creatornest.in' || loginKey === 'ad-01';
+    const superAdminResetEmail = (process.env.SUPER_ADMIN_RESET_EMAIL || 'jeetchoudhary40@gmail.com').trim().toLowerCase();
+    const isAdminIdentifier =
+      loginKey === adminEmail ||
+      loginKey === 'admin@creatornest.in' ||
+      loginKey === superAdminResetEmail ||
+      loginKey === 'ad-01';
 
     if (!user && isAdminIdentifier && envAdminPassword && loginPassword === envAdminPassword) {
       user = {

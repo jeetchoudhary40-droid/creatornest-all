@@ -14,7 +14,77 @@ export default function AdminLoginPage() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+
+  // Super Admin Forgot Password Modal State
+  const [resetModalOpen, setResetModalOpen] = useState(false);
+  const [resetEmail, setResetEmail] = useState('');
+  const [resetStep, setResetStep] = useState<'request' | 'confirm'>('request');
+  const [resetToken, setResetToken] = useState('');
+  const [newResetPassword, setNewResetPassword] = useState('');
+  const [resetMsg, setResetMsg] = useState('');
+  const [resetErr, setResetErr] = useState('');
+  const [resetSubmitting, setResetSubmitting] = useState(false);
+
   const router = useRouter();
+
+  const handleRequestSuperAdminReset = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setResetSubmitting(true);
+    setResetErr('');
+    setResetMsg('');
+    try {
+      const res = await fetch('/api/auth/reset-password', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'super_admin_request', identifier: resetEmail.trim() }),
+      });
+      const data = await res.json();
+      if (!data.success) {
+        throw new Error(data.error || 'Failed to send reset code.');
+      }
+      setResetToken('');
+      setResetMsg(data.message || 'Reset code sent to your authorized recovery email.');
+      setResetStep('confirm');
+    } catch (err: any) {
+      setResetErr(err.message || 'Request failed.');
+    } finally {
+      setResetSubmitting(false);
+    }
+  };
+
+  const handleConfirmSuperAdminReset = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!newResetPassword || newResetPassword.length < 6) {
+      setResetErr('New password must be at least 6 characters.');
+      return;
+    }
+    setResetSubmitting(true);
+    setResetErr('');
+    try {
+      const res = await fetch('/api/auth/reset-password', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'super_admin_confirm', token: resetToken.trim(), newPassword: newResetPassword }),
+      });
+      const data = await res.json();
+      if (!data.success) {
+        throw new Error(data.error || 'Failed to update password.');
+      }
+      setResetMsg(data.message || 'Super Admin password updated! You can now log in.');
+      setTimeout(() => {
+        setResetModalOpen(false);
+        setResetStep('request');
+        setResetEmail('');
+        setResetToken('');
+        setNewResetPassword('');
+        setResetMsg('');
+      }, 2000);
+    } catch (err: any) {
+      setResetErr(err.message || 'Reset failed.');
+    } finally {
+      setResetSubmitting(false);
+    }
+  };
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -107,7 +177,21 @@ export default function AdminLoginPage() {
           </div>
 
           <div className="space-y-2">
-            <label className="text-sm font-medium text-gray-400 ml-1">Password</label>
+            <div className="flex items-center justify-between">
+              <label className="text-sm font-medium text-gray-400 ml-1">Password</label>
+              <button
+                type="button"
+                onClick={() => {
+                  setResetModalOpen(true);
+                  setResetStep('request');
+                  setResetErr('');
+                  setResetMsg('');
+                }}
+                className="text-xs text-primary hover:underline"
+              >
+                Forgot Password?
+              </button>
+            </div>
             <div className="relative">
               <Lock className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-500" />
               <input 
@@ -152,6 +236,114 @@ export default function AdminLoginPage() {
           </Link>
         </div>
       </motion.div>
+
+      {resetModalOpen && (
+        <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            className="max-w-md w-full bg-surface border border-white/10 rounded-3xl p-6 shadow-2xl space-y-4"
+          >
+            <div>
+              <h2 className="text-lg font-bold text-white">Super Admin Password Reset</h2>
+              <p className="text-xs text-gray-400 mt-1">
+                Only the authorized Super Admin recovery email can reset portal access.
+              </p>
+            </div>
+
+            {resetErr && (
+              <div className="p-3 rounded-xl bg-red-500/10 border border-red-500/20 text-red-300 text-xs">
+                {resetErr}
+              </div>
+            )}
+
+            {resetMsg && (
+              <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs">
+                {resetMsg}
+              </div>
+            )}
+
+            {resetStep === 'request' ? (
+              <form onSubmit={handleRequestSuperAdminReset} className="space-y-4">
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">
+                    Authorized Recovery Email
+                  </label>
+                  <input
+                    type="email"
+                    required
+                    value={resetEmail}
+                    onChange={(e) => setResetEmail(e.target.value)}
+                    placeholder="Enter authorized recovery email"
+                    className="w-full bg-background border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-primary"
+                  />
+                </div>
+                <div className="flex items-center justify-end gap-2 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setResetModalOpen(false)}
+                    className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs font-bold text-gray-400"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={resetSubmitting}
+                    className="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary/90 text-background font-bold text-xs disabled:opacity-50"
+                  >
+                    {resetSubmitting ? 'Sending…' : 'Send Reset Code'}
+                  </button>
+                </div>
+              </form>
+            ) : (
+              <form onSubmit={handleConfirmSuperAdminReset} className="space-y-4">
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">
+                    Reset Code / Token (from email)
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={resetToken}
+                    onChange={(e) => setResetToken(e.target.value)}
+                    placeholder="Paste reset token from your email"
+                    className="w-full bg-background border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-primary"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">
+                    New Super Admin Password (min 6 chars)
+                  </label>
+                  <input
+                    type="password"
+                    required
+                    value={newResetPassword}
+                    onChange={(e) => setNewResetPassword(e.target.value)}
+                    placeholder="Enter new strong password"
+                    className="w-full bg-background border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-primary"
+                  />
+                </div>
+                <div className="flex items-center justify-end gap-2 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setResetStep('request')}
+                    className="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs font-bold text-gray-400"
+                  >
+                    Back
+                  </button>
+                  <button
+                    type="submit"
+                    disabled={resetSubmitting}
+                    className="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary/90 text-background font-bold text-xs disabled:opacity-50"
+                  >
+                    {resetSubmitting ? 'Updating…' : 'Set New Password'}
+                  </button>
+                </div>
+              </form>
+            )}
+          </motion.div>
+        </div>
+      )}
     </div>
   );
 }
