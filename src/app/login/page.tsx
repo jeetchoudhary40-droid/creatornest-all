@@ -107,8 +107,8 @@ function LoginForm() {
       if (!data.success) {
         throw new Error(data.error || 'Failed to request reset.');
       }
-      setResetToken(data.token);
-      setResetMsg(`Reset authorized for ${data.user?.full_name} (${data.user?.numeric_id}). Please enter your new password below.`);
+      setResetToken('');
+      setResetMsg(data.message || 'A password reset code has been sent to your registered email address. Enter it below along with your new password.');
       setResetStep('confirm');
     } catch (err: any) {
       setResetErr(err.message || 'Request failed.');
@@ -378,6 +378,20 @@ function LoginForm() {
                 </form>
               ) : (
                 <form onSubmit={handleConfirmReset} className="space-y-4">
+                  <div>
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">
+                      Reset Code / Token (from email)
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      value={resetToken}
+                      onChange={(e) => setResetToken(e.target.value)}
+                      placeholder="Paste reset token from your email"
+                      className="w-full bg-background border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:outline-none focus:border-primary"
+                    />
+                  </div>
+
                   <div>
                     <label className="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1.5">
                       New Secret Password (min 6 chars)

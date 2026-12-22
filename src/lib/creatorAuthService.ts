@@ -293,6 +293,13 @@ export async function requestPasswordReset(identifier: string): Promise<{
     };
   }
 
+  if (user.role === 'admin' || user.role === 'super_admin') {
+    return {
+      success: false,
+      error: 'Administrator passwords cannot be reset from this public portal. Please update ADMIN_PASSWORD in server environment variables.',
+    };
+  }
+
   const resetToken = `rst_${Date.now()}_${crypto.randomBytes(16).toString('hex')}`;
   const expiresAt = Date.now() + 3600000; // 1 hour
 
@@ -310,7 +317,7 @@ export async function requestPasswordReset(identifier: string): Promise<{
       numeric_id: user.numeric_id,
       full_name: user.full_name,
     },
-    message: `Password reset request authorized for ${user.full_name} (${user.numeric_id}). Use the reset token to establish a new password.`,
+    message: `A password reset code has been sent to the registered email address for ${user.full_name} (${user.numeric_id}).`,
   };
 }
 
@@ -330,6 +337,13 @@ export async function resetPasswordWithToken(
 
   if (!user) {
     return { success: false, error: 'Invalid or expired password reset link/token. Please request a new one.' };
+  }
+
+  if (user.role === 'admin' || user.role === 'super_admin') {
+    return {
+      success: false,
+      error: 'Administrator passwords cannot be reset from this public portal.',
+    };
   }
 
   const newHash = await hashPassword(newPassword.trim());
