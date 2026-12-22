@@ -47,11 +47,30 @@ export async function POST(req: NextRequest) {
     const users = getUsersFromFile();
 
     // Look for matching user by numeric_id or email
-    const user = users.find(u => {
+    let user = users.find(u => {
       const matchId = (u.numeric_id || '').toLowerCase() === loginKey;
       const matchEmail = (u.email || '').toLowerCase() === loginKey;
       return matchId || matchEmail;
     });
+
+    // Fallback for Super Admin when data/users.json is missing on deployed server
+    const envAdminPassword = process.env.ADMIN_PASSWORD;
+    const adminEmail = (process.env.ADMIN_EMAIL || 'admin@creatornest.in').trim().toLowerCase();
+    const isAdminIdentifier = loginKey === adminEmail || loginKey === 'admin@creatornest.in' || loginKey === 'ad-01';
+
+    if (!user && isAdminIdentifier && envAdminPassword && loginPassword === envAdminPassword) {
+      user = {
+        id: 'usr_ad_01',
+        numeric_id: 'AD-01',
+        email: adminEmail,
+        full_name: 'Super Admin',
+        role: 'super_admin',
+        user_type: 'super_admin',
+        plan_tier: 'enterprise',
+        permissions: ['all'],
+        status: 'active',
+      };
+    }
 
     if (!user) {
       return NextResponse.json(
@@ -64,7 +83,6 @@ export async function POST(req: NextRequest) {
     }
 
     // Password verification supporting environment variable for Admin and bcrypt/legacy hashes
-    const envAdminPassword = process.env.ADMIN_PASSWORD;
     const isSuperAdmin = user.role === 'admin' || user.role === 'super_admin';
     
     let isPasswordValid = false;
